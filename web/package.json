@@ -1,0 +1,13 @@
+{
+  "name": "triageiq-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TriageIQ React dashboard — ticket queue, detail view, AI reasoning, analytics",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
